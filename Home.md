@@ -6,3 +6,6 @@ https://kazuar.github.io/scraping-tutorial/
 
 Password strength tutorial
 https://css-tricks.com/password-strength-meter/
+
+Beautiful soup
+http://web.stanford.edu/~zlotnick/TextAsData/Web_Scraping_with_Beautiful_Soup.html
