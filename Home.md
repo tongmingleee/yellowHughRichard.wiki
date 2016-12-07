@@ -9,3 +9,5 @@ https://css-tricks.com/password-strength-meter/
 
 Beautiful soup
 http://web.stanford.edu/~zlotnick/TextAsData/Web_Scraping_with_Beautiful_Soup.html
+
+Amazon auto scaling http://docs.aws.amazon.com/autoscaling/latest/userguide/WhatIsAutoScaling.html
