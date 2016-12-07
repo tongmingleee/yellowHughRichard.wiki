@@ -1,5 +1,8 @@
 Welcome to the yellowHughRichard wiki!
 
+Passport in Node.js
+https://scotch.io/tutorials/easy-node-authentication-setup-and-local
+
 Stress testing:
 How to scrape a website that requires login with Python.
 https://kazuar.github.io/scraping-tutorial/
